@@ -8,3 +8,6 @@ Les données représentent des mesures de DO600 effectuées chaque heure pendant
 Votre nom
 ## Licence
 MIT
+## Méthode
+
+Le taux de croissance est calculé sur la phase exponentielle.
